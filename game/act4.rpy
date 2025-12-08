@@ -94,5 +94,6 @@ label act4:
     "Namun di balik dokumen yang ia tanda tangani, roda nasib mulai berputar."
     "Keputusan itu akan menentukan bukan hanya karier Rahmat…"
     "Tetapi juga keluarganya."
+    
     jump act5
     return

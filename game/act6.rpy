@@ -90,7 +90,7 @@ label act6:
         scene kamar tengah
         with fade
         show ratna kaget at stand_left
-        t "Ayang… aku tahu kamu nggak mungkin lakukan itu.Kamu harus tetap kuat."
+        t "Sayang… aku tahu kamu nggak mungkin lakukan itu.Kamu harus tetap kuat."
         show dianti diam at stand_right
         d "Ayah jangan nyerah ya…"
         menu: 

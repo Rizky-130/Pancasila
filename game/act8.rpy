@@ -1,5 +1,8 @@
 label act8:
     "ACT 8 - THE END"
+
+    scene black
+    with fade
     if(player_points>=0):
         "Setelah melalui badai besar yang hampir menghancurkan segalanya, Rahmat akhirnya berdiri sebagai manusia baru.
         Ia tidak lagi menjadi Bupati Jarakarta. Jabatan itu dilepaskannya dengan tenang, tanpa rasa marah atau penyesalan."

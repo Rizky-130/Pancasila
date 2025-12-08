@@ -221,7 +221,7 @@ label act5:
                 d "Ayah…?"
                 $ player_points -=1
 
-            "(langsung tidur tanpa bicara)":
+            "(Langsung tidur tanpa bicara)":
                 scene kamar
                 with fade
 
