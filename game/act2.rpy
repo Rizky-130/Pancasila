@@ -55,9 +55,9 @@ image adrian diam:
 image adrian marah:
     "Partner_marah.png"
 
-define p = Character("Putri")
-define r = Character("Rahmat")
-define a = Character("Adrian")
+define p = Character("Putri", "#ffffc8")
+define r = Character("Rahmat", color="#c8c8ff")
+define a = Character("Adrian", color="#c8ffc8")
 
 label act02:
     "Setelah masa kampanye yang melelahkan, akhrinya Rahmat resmi menjabat sebagai bupati Jarakarta. Hari pertama dimulai lebih pagi dari biasanya."
