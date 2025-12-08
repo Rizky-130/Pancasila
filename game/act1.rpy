@@ -11,8 +11,6 @@ define m = Character("Magawata", color="#ffffc8")
 define t = Character("Ratna", color="#ffc8ff")
 
 
-# The game starts here.
-
 image jokowaw senang:
     "Partner_senang.png"
 
@@ -97,7 +95,7 @@ transform stand_right:
     yalign -1.0
     zoom 0.35
 
-label start:
+label act1:
 
     # Show a background. This uses a placeholder by default, but you can
     # add a file (named either "bg room.png" or "bg room.jpg") to the
@@ -189,4 +187,5 @@ label start:
 
     "Act 1 completed."
 
+    jump act02
     return

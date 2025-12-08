@@ -118,5 +118,5 @@ label act02:
     "Hari pertama belum selesai, tapi Rahmat sudah merasakan beban dari kata-kata Ardian…"
     "Apakah ia akan tetap lurus, atau mulai goyah?"
 
-    # jump act3
+    jump act3
     return

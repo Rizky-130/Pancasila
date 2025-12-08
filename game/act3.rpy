@@ -70,7 +70,13 @@ image dianti marah:
 image dianti kaget:
     "Dianti_kaget.png"
 
-define p = Character("Putri", "#ffffc8")
+define p = Character("Putri",color "#ffffc8")
 define r = Character("Rahmat", color="#c8c8ff")
 define d = Character("Dianti", color="#ffc8c8")
 define t = Character("Ratna", color="#ffc8ff")
+
+label act3:
+
+"“Beberapa hari setelah Rahmat resmi menjabat, masalah kota mulai bermunculan satu per satu."
+"Keluhan warga, warisan masalah pemerintahan sebelumnya, dan tekanan media pelan-pelan menumpuk."
+"Rahmat mulai merasakan bahwa memimpin bukan hanya tentang keputusan…tetapi juga mengurus orang-orang yang tidak pernah puas.”"
