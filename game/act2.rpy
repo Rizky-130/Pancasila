@@ -23,6 +23,10 @@ image kamar tengah:
     "bg_rtengah1-01.png"
     zoom 0.25
 
+image ruang kantor:
+    "bg_kantor-01.png"
+    zoom 0.25
+
 image rahmat diam:
     "Rahmat_diem.png"
 
@@ -56,7 +60,7 @@ image adrian marah:
     "Partner_marah.png"
 
 
-define p = Character("Putri", color= "#ffffc8")
+define p = Character("Putri", color= "#ffffc9")
 define r = Character("Rahmat", color="#c8c8ff")
 define a = Character("Adrian", color="#c8ffc8")
 
@@ -64,13 +68,13 @@ label act02:
     "Setelah masa kampanye yang melelahkan, akhrinya Rahmat resmi menjabat sebagai bupati Jarakarta. Hari pertama dimulai lebih pagi dari biasanya."
     "Gedung pemerintahan yang besar dan penuh aktivitas membuat Rahmat merasa seperti memasuki dunia baru yang jauh berbeda dari kehidupannya sebagai warga biasa"
     "Disinilah segala keputusan penting akan dibuat... termasuk godaab pertama yang menunggu tanpa ia sadari."
-    scene kamar
+    scene ruang kantor
     with fade
 
     "Ini scene act 2"
     show putri senang at stand_left
     with dissolve
-    p " Selamat pagi pak bupati, Perkenalkan saya putri, Sekretaris pribadi yang ditugaskan untuk mendampingi Bapak mulai hari ini.{/cps}"
+    p " Selamat pagi pak bupati, Perkenalkan saya putri, Sekretaris pribadi yang ditugaskan untuk mendampingi Bapak mulai hari ini."
     show rahmat senang at stand_right
     with dissolve
     r " Oh iya, kamu putri ya senang bertemu denganmu mulai hari ini kita kerja bareng yah"
@@ -82,7 +86,6 @@ label act02:
     r "Pengusaha? di hari pertama."
     p "Biasanya mereka ingin memperkenalkan diri pak, bapak bisa memilih untuk datang atau tidak" 
     r "Baik... kita lihat nanti"
-    "{cps=15}......."
     scene 
     with fade
     scene kamar
@@ -104,15 +107,15 @@ label act02:
         "Maaf, saya tidak tertarik hal seperti itu":
             show adrian marah at stand_left
             a " Oh… begitu ya. Ya sudah, mungkin nanti kalau Bapak berubah pikiran."
-            $ variablePoints +=1
+            $ player_points +=1
         "Kita lihat nanti. Saya masih banyak yang harus dipelajari":
             show adrian senang at stand_left
             a " Betul, betul. Tidak perlu buru-buru."
         "Nanti kita atur saja. Kita cari waktu yang tepat":
             show adrian senang at stand_left
             a " Nah itu! Saya suka cara berpikir Bapak."   
-            $variablePoints -=1
-    scene dark1
+            $ player_points -=1
+    scene black
     with fade
     " Pertemuan singkat itu meninggalkan kesan aneh di benak Rahmat."
     "Gedung pemerintahan yang awalnya terlihat megah dan penuh harapan kini terasa seperti labirin penuh jebakan."
