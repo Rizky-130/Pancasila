@@ -97,6 +97,7 @@ define t = Character("Ratna", color="#ffc8ff")
 define a = Character("Adrian", color="#c8ffc8")
 
 label act5:
+    "Act 5 - CONTINUATION"
     if player_points >=0:
         scene black
         with fade

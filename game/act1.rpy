@@ -103,7 +103,7 @@ label start:
 
     scene rumah with fade
 
-    "Act 1 - TEMPAT BARU SUASANA BARU"
+    "Act 1 - FRESH START"
 
     "“Ada sebuah kota yang bernama jarakarta yang dimana kotanya itu banyak sekali yang 
     korupsi di dunia politik nya, lalu ada seseorang yang bernama Rahmat dan keluarga kecilnya

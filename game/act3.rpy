@@ -88,7 +88,7 @@ define t = Character("Ratna", color="#ffc8ff")
 define o = Character("Pendemo", color="#ff0000")
 
 label act3:
-
+    "Act 3 - PRESSURE AND MINOR CRACKS"
     "“Beberapa hari setelah Rahmat resmi menjabat, masalah kota mulai bermunculan satu per satu."
     "Keluhan warga, warisan masalah pemerintahan sebelumnya, dan tekanan media pelan-pelan menumpuk."
     "Rahmat mulai merasakan bahwa memimpin bukan hanya tentang keputusan… tetapi juga mengurus orang-orang yang tidak pernah puas.”"

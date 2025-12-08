@@ -65,6 +65,7 @@ define r = Character("Rahmat", color="#c8c8ff")
 define a = Character("Adrian", color="#c8ffc8")
 
 label act02:
+    "Act 2 - THE BEGINNING"
     "Setelah masa kampanye yang melelahkan, akhrinya Rahmat resmi menjabat sebagai bupati Jarakarta. Hari pertama dimulai lebih pagi dari biasanya."
     "Gedung pemerintahan yang besar dan penuh aktivitas membuat Rahmat merasa seperti memasuki dunia baru yang jauh berbeda dari kehidupannya sebagai warga biasa"
     "Disinilah segala keputusan penting akan dibuat... termasuk godaab pertama yang menunggu tanpa ia sadari."
