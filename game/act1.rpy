@@ -188,11 +188,5 @@ label start:
     "Namun, mampukah ia tetap teguh… atau justru tenggelam dalam pusaran kekuasaan dan korupsi?"
 
     "Act 1 completed."
-    
-
-    
-
-
-
 
     return
