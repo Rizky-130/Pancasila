@@ -233,5 +233,5 @@ label act5:
                 "“Retakan kecil mulai berubah menjadi luka."
                 "Rahmat tenggelam dalam pekerjaannya, sementara keluarganya perlahan menjauh.”"
 
-    # jump act6
+    jump act6
     return

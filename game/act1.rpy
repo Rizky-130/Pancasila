@@ -187,5 +187,5 @@ label start:
 
     "Act 1 completed."
 
-    jump act02
+    jump act2
     return

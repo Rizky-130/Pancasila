@@ -64,7 +64,7 @@ define p = Character("Putri", color= "#ffffc9")
 define r = Character("Rahmat", color="#c8c8ff")
 define a = Character("Adrian", color="#c8ffc8")
 
-label act02:
+label act2:
     "Act 2 - THE BEGINNING"
     "Setelah masa kampanye yang melelahkan, akhrinya Rahmat resmi menjabat sebagai bupati Jarakarta. Hari pertama dimulai lebih pagi dari biasanya."
     "Gedung pemerintahan yang besar dan penuh aktivitas membuat Rahmat merasa seperti memasuki dunia baru yang jauh berbeda dari kehidupannya sebagai warga biasa"
@@ -87,9 +87,8 @@ label act02:
     r "Pengusaha? di hari pertama."
     p "Biasanya mereka ingin memperkenalkan diri pak, bapak bisa memilih untuk datang atau tidak" 
     r "Baik... kita lihat nanti"
-    scene 
-    with fade
-    scene kamar
+ 
+    scene ruang kantor
     with fade
     show adrian senang at stand_left
     a " Pak Bupati Rahmat! Wah, akhirnya bisa ketemu langsung. Selamat atas kemenangan Bapak ya."
