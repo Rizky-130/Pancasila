@@ -55,7 +55,8 @@ image adrian diam:
 image adrian marah:
     "Partner_marah.png"
 
-define p = Character("Putri", "#ffffc8")
+
+define p = Character("Putri", color= "#ffffc8")
 define r = Character("Rahmat", color="#c8c8ff")
 define a = Character("Adrian", color="#c8ffc8")
 
