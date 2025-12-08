@@ -70,7 +70,7 @@ image dianti marah:
 image dianti kaget:
     "Dianti_kaget.png"
 
-define p = Character("Putri", color "#ffffc8")
+define p = Character("Putri", color= "#ffffc8")
 define r = Character("Rahmat", color="#c8c8ff")
 define d = Character("Dianti", color="#ffc8c8")
 define t = Character("Ratna", color="#ffc8ff")
