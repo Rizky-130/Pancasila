@@ -1,1 +1,0 @@
-default player_points = 0
