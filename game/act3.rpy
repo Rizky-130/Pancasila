@@ -140,6 +140,7 @@ label act3:
     t "Ya Allah… kamu baik-baik saja 'kan sayang?"
 
     show dianti senang at stand_center with moveinbottom
+    show ratna senang at stand_left
     d "Ayah jangan sedih. Aku sayang Ayah kok…"
 
     show rahmat senang at stand_right
@@ -176,6 +177,6 @@ label act3:
     "Tekanan pekerjaan mulai mempengaruhi suasana rumah."
     "Ratna mulai khawatir, Dianti mulai takut…"
     "Dan Rahmat mulai bertanya dalam hati—apakah dia mampu bertahan dalam dunia ini?”"
-    
-    # jump act4
+
+    jump act4
     return
